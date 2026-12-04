@@ -2,6 +2,7 @@
 title: One-Pot Creamy Tomato Pesto Pasta
 description: Pasta simmers right in a creamy tomato, pesto, and chicken broth sauce with spinach and fresh basil, so dinner comes together in a single skillet.
 date: 2026-12-04
+updated: 2026-12-04
 servings: 4
 time: { total: 30 }
 difficulty: easy
@@ -36,14 +37,17 @@ featured: false
 3. Pour in the chicken broth so the pasta is mostly submerged.
 4. Bring to a gentle boil, then lower to a medium-low simmer.
 5. Cook 12–18 minutes, stirring often and gently separating the noodles. If the sauce thickens before the pasta is done, add a splash of broth.
-6. When the pasta is tender, stir in the Parmesan and fresh basil.
+6. When the pasta is tender, stir in the Parmesan and fresh basil, plus a squeeze of lemon juice if you like.
 7. Let it rest 3–5 minutes so the sauce thickens.
 
 ## Notes
 - Copycat recipe: quantities were estimated from a video screenshot and have not been tested.
 - Taste before adding salt.
+- Mafaldine is the long, flat ribbon pasta with ruffled edges, similar to broken-up lasagna noodles. The video shows it laid in the pan uncooked.
+- The video also shows a pat of butter added with the broth and a squeeze of lemon at the end. Neither is on the card, so the butter amount (1 tbsp) is estimated and the lemon is unmeasured.
 
 ## Variations
 - Use marinara in place of the tomato sauce (the card says "rather than tomato paste").
+- Serve topped with blackened shrimp, as in the video.
 - For extra fiber, add cannellini beans.
 - For extra protein, serve with garlic butter shrimp or sliced chicken thighs.
