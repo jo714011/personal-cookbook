@@ -14,9 +14,10 @@ Recipes that have no image, or an image that should be replaced. Check this list
 | [Mom's Hamburger and Mashed Potatoes](../content/recipes/moms-hamburger-and-mashed-potatoes/index.md) | Never had a photo |
 | [One-Pot Creamy Tomato Pesto Pasta](../content/recipes/one-pot-creamy-tomato-pesto-pasta/index.md) | Never had a photo |
 | [Roasted Broccoli](../content/recipes/roasted-broccoli/index.md) | Never had a photo |
-| [Spicy Sicilian Shrimp](../content/recipes/spicy-sicilian-shrimp/index.md) | Never had a photo |
 | [Creamy Caramel Apple Dip](../content/recipes/creamy-caramel-apple-dip/index.md) | The shared Tasty Treats card photo only shows apple slices, not the dip |
 | [Fresh Berry Tart](../content/recipes/fresh-berry-tart/index.md) | The tart pieces on the Publix card photo are small and partly behind a hole punch, too small to crop |
+| [Spicy Citrus Grilled Shrimp](../content/recipes/spicy-citrus-grilled-shrimp/index.md) | A sticky note covers the middle of the magazine photo |
+| [Grilled Chicken with Avocado Salsa](../content/recipes/grilled-chicken-with-avocado-salsa/index.md) | Only photo on the printout is a tiny thumbnail |
 
 ## Image is not ideal, replace when possible
 
@@ -38,3 +39,6 @@ Recipes that have no image, or an image that should be replaced. Check this list
 | [Thai-Style Shrimp and Melon Salad](../content/recipes/thai-style-shrimp-and-melon-salad/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
 | [Ancho Salmon with Corn Relish and Avocado Rice](../content/recipes/ancho-salmon-with-corn-relish-and-avocado-rice/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
 | [Caesar-Style Tortellini with Pork](../content/recipes/caesar-style-tortellini-with-pork/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Spicy Sicilian Shrimp](../content/recipes/spicy-sicilian-shrimp/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Lemon Romano Chicken with Italian Pasta Salad](../content/recipes/lemon-romano-chicken-with-italian-pasta-salad/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Lemon-Artichoke Chicken and Rice](../content/recipes/lemon-artichoke-chicken-and-rice/index.md) | Cropped from the magazine's own photo (not a photo of a dish you made); a little soft from re-photographing the page |
