@@ -16,6 +16,7 @@ Recipes that have no image, or an image that should be replaced. Check this list
 | [Roasted Broccoli](../content/recipes/roasted-broccoli/index.md) | Never had a photo |
 | [Spicy Sicilian Shrimp](../content/recipes/spicy-sicilian-shrimp/index.md) | Never had a photo |
 | [Creamy Caramel Apple Dip](../content/recipes/creamy-caramel-apple-dip/index.md) | The shared Tasty Treats card photo only shows apple slices, not the dip |
+| [Fresh Berry Tart](../content/recipes/fresh-berry-tart/index.md) | The tart pieces on the Publix card photo are small and partly behind a hole punch, too small to crop |
 
 ## Image is not ideal, replace when possible
 
@@ -32,3 +33,8 @@ Recipes that have no image, or an image that should be replaced. Check this list
 | [Chicken and Gnocchi Soup](../content/recipes/chicken-and-gnocchi-soup/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
 | [Pizza Eyeballs](../content/recipes/pizza-eyeballs/index.md) | Cropped from the shared Publix Tasty Treats card photo (also used on the other treat recipe, and not a photo of a dish you made); a little soft from re-photographing the card |
 | [Waffles on a Stick](../content/recipes/waffles-on-a-stick/index.md) | Cropped from the shared Publix Tasty Treats card photo (also used on the other treat recipe, and not a photo of a dish you made); a little soft from re-photographing the card |
+| [Arugula-Topped Chicken Sausage Pizza](../content/recipes/arugula-topped-chicken-sausage-pizza/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Cajun Sausage and Chicken Pizza](../content/recipes/cajun-sausage-and-chicken-pizza/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Thai-Style Shrimp and Melon Salad](../content/recipes/thai-style-shrimp-and-melon-salad/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Ancho Salmon with Corn Relish and Avocado Rice](../content/recipes/ancho-salmon-with-corn-relish-and-avocado-rice/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Caesar-Style Tortellini with Pork](../content/recipes/caesar-style-tortellini-with-pork/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
