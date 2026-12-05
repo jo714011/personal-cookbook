@@ -18,6 +18,7 @@ Recipes that have no image, or an image that should be replaced. Check this list
 | [Fresh Berry Tart](../content/recipes/fresh-berry-tart/index.md) | The tart pieces on the Publix card photo are small and partly behind a hole punch, too small to crop |
 | [Spicy Citrus Grilled Shrimp](../content/recipes/spicy-citrus-grilled-shrimp/index.md) | A sticky note covers the middle of the magazine photo |
 | [Grilled Chicken with Avocado Salsa](../content/recipes/grilled-chicken-with-avocado-salsa/index.md) | Only photo on the printout is a tiny thumbnail |
+| [Chicken, Mushroom, and Wild Rice Stew](../content/recipes/chicken-mushroom-and-wild-rice-stew/index.md) | The magazine page's photo is of a different dish (the Lemon-Artichoke Chicken and Rice) |
 
 ## Image is not ideal, replace when possible
 
@@ -42,3 +43,5 @@ Recipes that have no image, or an image that should be replaced. Check this list
 | [Spicy Sicilian Shrimp](../content/recipes/spicy-sicilian-shrimp/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
 | [Lemon Romano Chicken with Italian Pasta Salad](../content/recipes/lemon-romano-chicken-with-italian-pasta-salad/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
 | [Lemon-Artichoke Chicken and Rice](../content/recipes/lemon-artichoke-chicken-and-rice/index.md) | Cropped from the magazine's own photo (not a photo of a dish you made); a little soft from re-photographing the page |
+| [Bacon-Wrapped Chicken with Sugar Snap Peas](../content/recipes/bacon-wrapped-chicken-with-sugar-snap-peas/index.md) | Cropped from the magazine's own photo (not a photo of a dish you made); a little soft from re-photographing the page |
+| [Italian Grilled Cheese](../content/recipes/italian-grilled-cheese/index.md) | Cropped from the magazine's own photo (not a photo of a dish you made); a little soft from re-photographing the page |
