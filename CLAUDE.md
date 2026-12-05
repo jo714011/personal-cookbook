@@ -54,6 +54,7 @@ Rules:
 - Remote images: when the user supplies an image link, set `image:` to that `https://` URL instead of downloading it (no file in the folder). Never download or commit a site's photos on your own; only use a remote image when the user gives the link.
 - Content from other sites (URL imports, cookbooks): copy ingredients and quantities exactly, but **rewrite instructions and the description in your own words** (same steps, temperatures, and times). Don't download or commit the site's photos (see Remote images above).
 - Family and handwritten recipes: transcribe faithfully. Don't "improve" them silently; put suggestions under `## Variations`. Put guesses for illegible or missing values in `## Notes`, marked "(estimated)", after asking the user about anything important.
+- Image tracking: keep `docs/image-todo.md` up to date. List any recipe added or edited with no image or a weak one (blurry, borrowed from a card or site, wrong dish), and remove the row once a good photo is in.
 - Recipes tagged `sample` are seed content and can be deleted once real recipes exist.
 
 ## Commands
