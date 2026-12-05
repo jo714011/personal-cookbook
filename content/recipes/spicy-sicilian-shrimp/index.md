@@ -2,6 +2,8 @@
 title: Spicy Sicilian Shrimp
 description: Jumbo shrimp cooked in a garlicky, chile-spiked olive oil and butter sauce brightened with lemon and parsley, served with sliced baguette for mopping up every drop.
 date: 2026-12-04
+updated: 2026-12-05
+image: hero.webp
 servings: 4
 time: { prep: 20, cook: 5, total: 25 }
 difficulty: easy
@@ -19,7 +21,7 @@ ingredients:
     - { qty: 1.5, unit: lb, item: peeled and deveined jumbo shrimp, note: thaw if needed }
     - { qty: 1, unit: tsp, item: kosher salt }
     - { qty: 4, unit: tbsp, item: unsalted butter }
-source: { type: cookbook, name: Recipe card }
+source: { type: cookbook, name: Publix Aprons }
 featured: false
 ---
 
@@ -32,3 +34,4 @@ featured: false
 ## Notes
 - Card's cooking sequence: about 20 minutes for the first step, then 5 minutes to finish the shrimp and serve.
 - Nutrition per 1/4 recipe, per the card: 600 kcal, 40 g fat, 36 g carbs, 36 g protein.
+- Handwritten sticky note on the card: "Serve w/ spaghetti. Keep seeds or add red pepper".
