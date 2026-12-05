@@ -2,7 +2,7 @@
 title: One-Pot Creamy Tomato Pesto Pasta
 description: Pasta simmers right in a creamy tomato, pesto, and chicken broth sauce with spinach and fresh basil, so dinner comes together in a single skillet.
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 servings: 4
 time: { total: 30 }
 difficulty: easy
@@ -43,6 +43,8 @@ featured: false
 ## Notes
 - Copycat recipe: quantities were estimated from a video screenshot and have not been tested.
 - Taste before adding salt.
+- Made with chicken (handwritten sticky note on the printout).
+- Tested notes (handwritten): use about 1.5x the spinach. Go lighter on the red pepper than you think; it was eyeballed and still a bit much. Plan on at least 18 minutes of cooking. One package of fresh basil was used, so try two next time, and add more pesto.
 - Mafaldine is the long, flat ribbon pasta with ruffled edges, similar to broken-up lasagna noodles. The video shows it laid in the pan uncooked.
 - The video also shows a pat of butter added with the broth and a squeeze of lemon at the end. Neither is on the card, so the butter amount (1 tbsp) is estimated and the lemon is unmeasured.
 
