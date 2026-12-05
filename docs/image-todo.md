@@ -15,6 +15,7 @@ Recipes that have no image, or an image that should be replaced. Check this list
 | [One-Pot Creamy Tomato Pesto Pasta](../content/recipes/one-pot-creamy-tomato-pesto-pasta/index.md) | Never had a photo |
 | [Roasted Broccoli](../content/recipes/roasted-broccoli/index.md) | Never had a photo |
 | [Spicy Sicilian Shrimp](../content/recipes/spicy-sicilian-shrimp/index.md) | Never had a photo |
+| [Creamy Caramel Apple Dip](../content/recipes/creamy-caramel-apple-dip/index.md) | The shared Tasty Treats card photo only shows apple slices, not the dip |
 
 ## Image is not ideal, replace when possible
 
@@ -27,3 +28,7 @@ Recipes that have no image, or an image that should be replaced. Check this list
 | [Grilled Marinated Steak with Spicy Herb Salad](../content/recipes/grilled-marinated-steak-with-spicy-herb-salad/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
 | [Chicken with Zhoug-Style Sauce](../content/recipes/chicken-with-zhoug-style-sauce/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
 | [Pan-Roasted Fish with Rice and Cilantro-Edamame Pesto](../content/recipes/pan-roasted-fish-with-rice-and-cilantro-edamame-pesto/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Fish with Pecan Caper Relish and Potato Squash Bake](../content/recipes/fish-with-pecan-caper-relish-and-potato-squash-bake/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Chicken and Gnocchi Soup](../content/recipes/chicken-and-gnocchi-soup/index.md) | Cropped from the Publix recipe card's own photo (not a photo of a dish you made); a little soft from re-photographing the card |
+| [Pizza Eyeballs](../content/recipes/pizza-eyeballs/index.md) | Cropped from the shared Publix Tasty Treats card photo (also used on the other treat recipe, and not a photo of a dish you made); a little soft from re-photographing the card |
+| [Waffles on a Stick](../content/recipes/waffles-on-a-stick/index.md) | Cropped from the shared Publix Tasty Treats card photo (also used on the other treat recipe, and not a photo of a dish you made); a little soft from re-photographing the card |
